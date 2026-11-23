@@ -1,0 +1,35 @@
+button :hover{
+    background-color: rgba(16, 16, 176, 0.758);
+    color: white;
+}
+
+input:focus {
+    border: 2px solid rgba(0, 128, 0, 0.784);
+    background-color:antiquewhite;
+}
+
+p:first-child {
+    font-weight: bold;
+}
+
+li:last-child {
+    color:red;
+}
+
+tr :nth-child(even) { /*linhas pares*/
+    background-color: #f2f2f2;
+} 
+tr :nth-child (odd) {/*Linhas Impares*/
+    background-color: rgb(254, 206, 214);
+}
+
+table{
+    border-collapse: collapse;
+    width: 50%;
+}
+
+td, th {
+    border: 1px solid #333;
+    padding: 8px;
+    text-aling:center;
+}
