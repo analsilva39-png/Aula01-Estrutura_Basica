@@ -1,0 +1,67 @@
+/*transição: De uma cor a outra e tamanho aumentado*/
+button {
+    background: blue;
+    color: white;
+    transition: background 0.3s ease; /*Duração do efeito*/
+    border: none;
+}
+
+button:hover {
+    background: rgb(255, 150, 3);
+   transform: scale(1.2);
+}
+
+
+/*Animação: piscar*/
+@keyframes piscar {
+    0% { opacity: 1; }
+    50% { opacity: 0; }
+    100% { opacity: 1; }
+}
+
+div {
+    animation: piscar 5s infinite;
+    width: 100px;
+    height: 100px;
+    background-color: rgb(0, 129, 184);
+    text-align: center;
+    color: rgb(0, 0, 0);
+}
+
+/*Imagem que mexe*/
+img:hover{
+    transform: rotate(20deg);
+    transition: transdorm 0.5s;
+}
+
+/*Movimentação*/
+div:hover {
+  transform: translate(50px, 20px);
+}
+
+#div1 {
+    background: linear-gradient(to right, blue, orange);
+}
+#div2 {
+    background: radial-gradient(circle, rgb(102, 0, 128), blue)
+}
+
+img {
+    opacity: 0.7;
+}
+
+div {
+    border-radius: 10px; /*arredonda as bordas*/
+}
+
+img {
+    border-radius: 50%; /*Cria imagem redonda*/
+}
+
+@keyframes infinito{
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+img:hover  {
+    animation: infinito 0.5s linear infinite;
+}
